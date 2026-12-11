@@ -1,0 +1,21 @@
+{
+  "name": "SafeLog - Halal, MeSTI & HACCP Compliance",
+  "short_name": "SafeLog",
+  "description": "Offline-first food safety compliance system for Halal, MeSTI, and HACCP records.",
+  "start_url": "./dashboard/index.php",
+  "display": "standalone",
+  "background_color": "#0B1626",
+  "theme_color": "#0B1626",
+  "icons": [
+    {
+      "src": "assets/images/logo-128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
